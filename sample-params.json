@@ -1,0 +1,38 @@
+[
+    {
+        "ParameterKey": "CreateNewBackupVault",
+        "ParameterValue": "true"
+    },
+    {
+        "ParameterKey": "BackupVaultName",
+        "ParameterValue": "mybackup-vault-sample"
+    },
+    {
+        "ParameterKey": "BackupPlanName",
+        "ParameterValue": "daily-backup-sample"
+    },
+    {
+        "ParameterKey": "BackupSelectionName",
+        "ParameterValue": "daily-backup"
+    },
+    {
+        "ParameterKey": "Team",
+        "ParameterValue": "AppTeamSample"
+    },
+    {
+        "ParameterKey": "Email",
+        "ParameterValue": "tom.towne@softchoice.com"
+    },
+    {
+        "ParameterKey": "BackupPolicy",
+        "ParameterValue": "BackupOnceDaily"
+    },
+    {
+        "ParameterKey": "BackupDefaultRole",
+        "ParameterValue": "arn:aws:iam::084413524084:role/service-role/AWSBackupDefaultServiceRole"
+    },
+    {
+        "ParameterKey": "DeleteAfterDays",
+        "ParameterValue": "30"
+    }
+]
