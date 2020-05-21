@@ -5,11 +5,11 @@
     },
     {
         "ParameterKey": "BackupVaultName",
-        "ParameterValue": "mybackup-vault-sample"
+        "ParameterValue": "primary-vault-prod"
     },
     {
         "ParameterKey": "BackupPlanName",
-        "ParameterValue": "daily-backup-sample"
+        "ParameterValue": "daily-backup-prod"
     },
     {
         "ParameterKey": "BackupSelectionName",
@@ -17,7 +17,7 @@
     },
     {
         "ParameterKey": "Team",
-        "ParameterValue": "AppTeamSample"
+        "ParameterValue": "AppTeamProd"
     },
     {
         "ParameterKey": "Email",
@@ -33,6 +33,6 @@
     },
     {
         "ParameterKey": "DeleteAfterDays",
-        "ParameterValue": "30"
+        "ParameterValue": "3"
     }
 ]
